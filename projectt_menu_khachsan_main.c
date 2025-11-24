@@ -17,9 +17,13 @@ int themPhong(Room addRoom[], int roomCount){
 	
 	for(int i=0; i<roomCount; i++){
 		if(strcmp(addRoom[i].room, id)==0){
-			printf("Phong da ton tai!\n");
-			return roomCount;
+			exist=i; 
+			break;
 		}
+	}
+	if(exist !=-1){
+		printf("Phong da ton tai!\n");
+		return roomCount;
 	}
 	strcpy(addRoom[roomCount].room, id);
 	do{
@@ -102,4 +106,5 @@ int main(){
 	}
 }
 }
+
 
